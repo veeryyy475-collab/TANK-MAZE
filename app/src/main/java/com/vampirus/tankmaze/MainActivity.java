@@ -21,7 +21,7 @@ public class MainActivity extends Activity {
         setContentView(new GameView());
     }
 
-    static class GameView extends View {
+    class GameView extends View {
         final int W=960, H=540;
         final Paint p=new Paint(3);
         final Random rng=new Random();
